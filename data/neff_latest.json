@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-29T14:30:37+00:00",
+  "generated_at": "2026-11-29T15:00:42+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.169411,
-          "n_eff": 4.83,
+          "kappa": 1.17034,
+          "n_eff": 4.82,
           "c_null": 0.01771,
-          "c_ratio": 0.579,
-          "n_turn": 9.9,
-          "consistency": 0.0102,
-          "efficiency_ratio": 0.1945,
-          "sigma_per_bar": 142.9736,
-          "last": 59675.6,
+          "c_ratio": 1.257,
+          "n_turn": 9.75,
+          "consistency": 0.0223,
+          "efficiency_ratio": 0.2762,
+          "sigma_per_bar": 143.4821,
+          "last": 59930.6,
           "state": "smooth",
-          "candle_ts": 1795962300000
+          "candle_ts": 1795964100000
         },
         "15m": {
-          "kappa": 1.139981,
-          "n_eff": 5.24,
+          "kappa": 1.149889,
+          "n_eff": 5.09,
           "c_null": 0.01771,
-          "c_ratio": 0.725,
-          "n_turn": 11.66,
-          "consistency": 0.0128,
-          "efficiency_ratio": 0.0573,
-          "sigma_per_bar": 161.1703,
-          "last": 59675.6,
+          "c_ratio": 0.217,
+          "n_turn": 11.33,
+          "consistency": 0.0038,
+          "efficiency_ratio": 0.1152,
+          "sigma_per_bar": 165.7294,
+          "last": 59930.6,
           "state": "circular",
-          "candle_ts": 1795961700000
+          "candle_ts": 1795963500000
         },
         "1H": {
-          "kappa": 1.159688,
-          "n_eff": 4.96,
+          "kappa": 1.158399,
+          "n_eff": 4.97,
           "c_null": 0.01771,
-          "c_ratio": 1.496,
-          "n_turn": 11.64,
-          "consistency": 0.0265,
-          "efficiency_ratio": 0.1554,
-          "sigma_per_bar": 373.3433,
-          "last": 59676.1,
+          "c_ratio": 1.061,
+          "n_turn": 11.59,
+          "consistency": 0.0188,
+          "efficiency_ratio": 0.1387,
+          "sigma_per_bar": 374.7978,
+          "last": 59930.6,
           "state": "circular",
-          "candle_ts": 1795957200000
+          "candle_ts": 1795960800000
         },
         "4H": {
           "kappa": 1.213634,
