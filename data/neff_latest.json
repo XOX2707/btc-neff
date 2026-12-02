@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T11:00:45+00:00",
+  "generated_at": "2026-12-02T11:13:35+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.20479,
-          "n_eff": 4.47,
+          "kappa": 1.202646,
+          "n_eff": 4.49,
           "c_null": 0.01771,
-          "c_ratio": 0.409,
-          "n_turn": 8.45,
-          "consistency": 0.0072,
-          "efficiency_ratio": 0.081,
-          "sigma_per_bar": 77.3783,
-          "last": 59643.5,
-          "state": "normal",
-          "candle_ts": 1796208900000
+          "c_ratio": 2.175,
+          "n_turn": 8.78,
+          "consistency": 0.0385,
+          "efficiency_ratio": 0.0183,
+          "sigma_per_bar": 79.1998,
+          "last": 59769.0,
+          "state": "smooth",
+          "candle_ts": 1796209500000
         },
         "15m": {
           "kappa": 1.205578,
