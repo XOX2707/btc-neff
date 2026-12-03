@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-03T18:30:38+00:00",
+  "generated_at": "2026-12-03T19:00:44+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.212187,
-          "n_eff": 4.41,
+          "kappa": 1.211504,
+          "n_eff": 4.42,
           "c_null": 0.01771,
-          "c_ratio": 0.719,
-          "n_turn": 9.35,
-          "consistency": 0.0127,
-          "efficiency_ratio": 0.0063,
-          "sigma_per_bar": 285.3651,
-          "last": 51859.2,
+          "c_ratio": 2.169,
+          "n_turn": 9.75,
+          "consistency": 0.0384,
+          "efficiency_ratio": 0.0788,
+          "sigma_per_bar": 271.9536,
+          "last": 51863.9,
           "state": "normal",
-          "candle_ts": 1796322300000
+          "candle_ts": 1796324100000
         },
         "15m": {
-          "kappa": 1.191038,
-          "n_eff": 4.6,
+          "kappa": 1.193127,
+          "n_eff": 4.58,
           "c_null": 0.01771,
-          "c_ratio": 0.914,
-          "n_turn": 10.5,
-          "consistency": 0.0162,
-          "efficiency_ratio": 0.3643,
-          "sigma_per_bar": 461.0362,
-          "last": 51859.2,
+          "c_ratio": 0.589,
+          "n_turn": 9.96,
+          "consistency": 0.0104,
+          "efficiency_ratio": 0.3519,
+          "sigma_per_bar": 464.6585,
+          "last": 51863.9,
           "state": "smooth",
-          "candle_ts": 1796321700000
+          "candle_ts": 1796323500000
         },
         "1H": {
-          "kappa": 1.158754,
-          "n_eff": 4.97,
+          "kappa": 1.16674,
+          "n_eff": 4.87,
           "c_null": 0.01771,
-          "c_ratio": 2.163,
-          "n_turn": 10.9,
-          "consistency": 0.0383,
-          "efficiency_ratio": 0.3444,
-          "sigma_per_bar": 625.3614,
-          "last": 52817.2,
-          "state": "circular",
-          "candle_ts": 1796317200000
+          "c_ratio": 2.196,
+          "n_turn": 10.99,
+          "consistency": 0.0389,
+          "efficiency_ratio": 0.3775,
+          "sigma_per_bar": 633.5353,
+          "last": 51863.9,
+          "state": "smooth",
+          "candle_ts": 1796320800000
         },
         "4H": {
           "kappa": 1.188838,
