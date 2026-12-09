@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-09T00:00:46+00:00",
+  "generated_at": "2026-12-09T00:30:40+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.276827,
-          "n_eff": 3.98,
+          "kappa": 1.269261,
+          "n_eff": 4.02,
           "c_null": 0.01771,
-          "c_ratio": 0.338,
-          "n_turn": 7.12,
-          "consistency": 0.006,
-          "efficiency_ratio": 0.0777,
-          "sigma_per_bar": 95.2708,
-          "last": 47329.6,
+          "c_ratio": 1.949,
+          "n_turn": 7.85,
+          "consistency": 0.0345,
+          "efficiency_ratio": 0.0064,
+          "sigma_per_bar": 89.5813,
+          "last": 47448.0,
           "state": "normal",
-          "candle_ts": 1796774100000
+          "candle_ts": 1796775900000
         },
         "15m": {
-          "kappa": 1.184493,
+          "kappa": 1.183818,
           "n_eff": 4.67,
           "c_null": 0.01771,
-          "c_ratio": 2.451,
-          "n_turn": 8.88,
-          "consistency": 0.0434,
-          "efficiency_ratio": 0.0584,
-          "sigma_per_bar": 174.7403,
-          "last": 47329.6,
+          "c_ratio": 1.824,
+          "n_turn": 8.91,
+          "consistency": 0.0323,
+          "efficiency_ratio": 0.0545,
+          "sigma_per_bar": 172.618,
+          "last": 47448.0,
           "state": "smooth",
-          "candle_ts": 1796773500000
+          "candle_ts": 1796775300000
         },
         "1H": {
           "kappa": 1.24526,
