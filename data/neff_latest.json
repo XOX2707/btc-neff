@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-21T19:30:46+00:00",
+  "generated_at": "2026-12-21T20:00:54+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.256313,
-          "n_eff": 4.1,
+          "kappa": 1.267725,
+          "n_eff": 4.03,
           "c_null": 0.01771,
-          "c_ratio": 0.547,
-          "n_turn": 8.06,
-          "consistency": 0.0097,
-          "efficiency_ratio": 0.0462,
-          "sigma_per_bar": 85.1377,
-          "last": 44749.5,
+          "c_ratio": 1.321,
+          "n_turn": 7.83,
+          "consistency": 0.0234,
+          "efficiency_ratio": 0.0848,
+          "sigma_per_bar": 77.3002,
+          "last": 44813.5,
           "state": "normal",
-          "candle_ts": 1797881100000
+          "candle_ts": 1797882900000
         },
         "15m": {
-          "kappa": 1.240139,
+          "kappa": 1.239992,
           "n_eff": 4.2,
           "c_null": 0.01771,
-          "c_ratio": 0.981,
-          "n_turn": 8.16,
-          "consistency": 0.0174,
-          "efficiency_ratio": 0.1818,
-          "sigma_per_bar": 118.5666,
-          "last": 44749.5,
+          "c_ratio": 0.092,
+          "n_turn": 8.01,
+          "consistency": 0.0016,
+          "efficiency_ratio": 0.1656,
+          "sigma_per_bar": 118.9661,
+          "last": 44813.5,
           "state": "normal",
-          "candle_ts": 1797880500000
+          "candle_ts": 1797882300000
         },
         "1H": {
-          "kappa": 1.249354,
-          "n_eff": 4.14,
-          "c_null": 0.01771,
-          "c_ratio": 0.808,
-          "n_turn": 9.08,
-          "consistency": 0.0143,
-          "efficiency_ratio": 0.2485,
-          "sigma_per_bar": 242.6793,
-          "last": 44827.2,
-          "state": "normal",
-          "candle_ts": 1797876000000
-        },
-        "4H": {
-          "kappa": 1.243887,
+          "kappa": 1.242851,
           "n_eff": 4.18,
           "c_null": 0.01771,
-          "c_ratio": 0.535,
-          "n_turn": 7.56,
-          "consistency": 0.0095,
-          "efficiency_ratio": 0.0562,
-          "sigma_per_bar": 572.1435,
-          "last": 45186.0,
+          "c_ratio": 0.377,
+          "n_turn": 9.25,
+          "consistency": 0.0067,
+          "efficiency_ratio": 0.2316,
+          "sigma_per_bar": 241.4443,
+          "last": 44813.5,
           "state": "normal",
-          "candle_ts": 1797854400000
+          "candle_ts": 1797879600000
+        },
+        "4H": {
+          "kappa": 1.243492,
+          "n_eff": 4.18,
+          "c_null": 0.01771,
+          "c_ratio": 1.512,
+          "n_turn": 7.5,
+          "consistency": 0.0268,
+          "efficiency_ratio": 0.0824,
+          "sigma_per_bar": 572.1038,
+          "last": 44813.5,
+          "state": "normal",
+          "candle_ts": 1797868800000
         },
         "1D": {
           "kappa": 1.233822,
