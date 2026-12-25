@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-12-25T11:30:46+00:00",
+  "generated_at": "2026-12-25T12:00:49+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.24255,
-          "n_eff": 4.19,
-          "c_null": 0.01771,
-          "c_ratio": 0.041,
-          "n_turn": 9.01,
-          "consistency": 0.0007,
-          "efficiency_ratio": 0.0903,
-          "sigma_per_bar": 109.607,
-          "last": 50221.6,
-          "state": "normal",
-          "candle_ts": 1798197900000
-        },
-        "15m": {
-          "kappa": 1.246839,
+          "kappa": 1.246078,
           "n_eff": 4.16,
           "c_null": 0.01771,
-          "c_ratio": 0.516,
-          "n_turn": 8.78,
-          "consistency": 0.0091,
-          "efficiency_ratio": 0.2631,
-          "sigma_per_bar": 154.3022,
-          "last": 50221.6,
+          "c_ratio": 1.288,
+          "n_turn": 8.5,
+          "consistency": 0.0228,
+          "efficiency_ratio": 0.1265,
+          "sigma_per_bar": 110.2234,
+          "last": 50344.0,
           "state": "normal",
-          "candle_ts": 1798197300000
+          "candle_ts": 1798199700000
         },
-        "1H": {
-          "kappa": 1.210471,
-          "n_eff": 4.43,
-          "c_null": 0.01771,
-          "c_ratio": 1.964,
-          "n_turn": 9.9,
-          "consistency": 0.0348,
-          "efficiency_ratio": 0.215,
-          "sigma_per_bar": 251.272,
-          "last": 50421.8,
-          "state": "normal",
-          "candle_ts": 1798192800000
-        },
-        "4H": {
-          "kappa": 1.243557,
+        "15m": {
+          "kappa": 1.243659,
           "n_eff": 4.18,
           "c_null": 0.01771,
-          "c_ratio": 1.153,
-          "n_turn": 7.32,
-          "consistency": 0.0204,
-          "efficiency_ratio": 0.1515,
-          "sigma_per_bar": 668.7269,
-          "last": 49836.1,
+          "c_ratio": 0.633,
+          "n_turn": 8.93,
+          "consistency": 0.0112,
+          "efficiency_ratio": 0.2678,
+          "sigma_per_bar": 152.9976,
+          "last": 50344.0,
           "state": "normal",
-          "candle_ts": 1798171200000
+          "candle_ts": 1798199100000
+        },
+        "1H": {
+          "kappa": 1.204768,
+          "n_eff": 4.47,
+          "c_null": 0.01771,
+          "c_ratio": 0.776,
+          "n_turn": 9.61,
+          "consistency": 0.0137,
+          "efficiency_ratio": 0.2677,
+          "sigma_per_bar": 239.8319,
+          "last": 50344.0,
+          "state": "normal",
+          "candle_ts": 1798196400000
+        },
+        "4H": {
+          "kappa": 1.246443,
+          "n_eff": 4.16,
+          "c_null": 0.01771,
+          "c_ratio": 0.114,
+          "n_turn": 7.46,
+          "consistency": 0.002,
+          "efficiency_ratio": 0.1772,
+          "sigma_per_bar": 669.2614,
+          "last": 50344.0,
+          "state": "normal",
+          "candle_ts": 1798185600000
         },
         "1D": {
           "kappa": 1.232446,
