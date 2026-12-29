@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-29T10:30:46+00:00",
+  "generated_at": "2026-12-29T11:00:55+00:00",
   "instruments": {
     "BTC-USDT": {
       "timeframes": {
         "5m": {
-          "kappa": 1.206295,
-          "n_eff": 4.46,
+          "kappa": 1.203644,
+          "n_eff": 4.48,
           "c_null": 0.01771,
-          "c_ratio": 0.212,
-          "n_turn": 8.95,
-          "consistency": 0.0038,
-          "efficiency_ratio": 0.2691,
-          "sigma_per_bar": 59.4182,
-          "last": 48583.9,
+          "c_ratio": 1.381,
+          "n_turn": 9.27,
+          "consistency": 0.0245,
+          "efficiency_ratio": 0.276,
+          "sigma_per_bar": 59.109,
+          "last": 48324.1,
           "state": "normal",
-          "candle_ts": 1798539900000
+          "candle_ts": 1798541700000
         },
         "15m": {
-          "kappa": 1.260795,
-          "n_eff": 4.07,
+          "kappa": 1.256033,
+          "n_eff": 4.1,
           "c_null": 0.01771,
-          "c_ratio": 0.716,
-          "n_turn": 7.31,
-          "consistency": 0.0127,
-          "efficiency_ratio": 0.0087,
-          "sigma_per_bar": 104.495,
-          "last": 48583.9,
+          "c_ratio": 0.756,
+          "n_turn": 7.29,
+          "consistency": 0.0134,
+          "efficiency_ratio": 0.077,
+          "sigma_per_bar": 107.1652,
+          "last": 48324.1,
           "state": "normal",
-          "candle_ts": 1798539300000
+          "candle_ts": 1798541100000
         },
         "1H": {
-          "kappa": 1.212141,
-          "n_eff": 4.41,
+          "kappa": 1.21666,
+          "n_eff": 4.38,
           "c_null": 0.01771,
-          "c_ratio": 0.742,
-          "n_turn": 7.9,
-          "consistency": 0.0131,
-          "efficiency_ratio": 0.0716,
-          "sigma_per_bar": 181.7892,
-          "last": 48661.8,
+          "c_ratio": 0.657,
+          "n_turn": 8.02,
+          "consistency": 0.0116,
+          "efficiency_ratio": 0.1183,
+          "sigma_per_bar": 186.2509,
+          "last": 48324.1,
           "state": "normal",
-          "candle_ts": 1798534800000
+          "candle_ts": 1798538400000
         },
         "4H": {
           "kappa": 1.245359,
